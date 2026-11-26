@@ -1,0 +1,8 @@
+{
+  "name": "Agent Thozhan",
+  "description": "AI-Powered Smart Document Vault for Tamil Nadu citizens to securely upload, classify, preview, and manage personal civic documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
